@@ -1,0 +1,20 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"version": "v1.0.0",
+	"id": "user.editor-select-filter",
+	"name": "Editor Select Filter",
+	"developer": "user",
+	"description": "Adds toggles to the Eclipse menu: select only Details or only Static objects in the editor.",
+	"dependencies": {
+		"eclipse.eclipse-menu": {
+			"version": ">=1.9.0",
+			"required": true
+		}
+	}
+}
